@@ -1,0 +1,19 @@
+1-Atualizar o windowns: winget source update
+2-comando para o python se estiver instalado: python --version, python 3.14.7
+3-comando pip? pip --version , mostrou pip 26.2.1
+4-site para python: https://www.python.org/
+5-Sobre o path:  permite que o Windows encontre e execute o Python e o pip de qualquer pasta no terminal (CMD ou PowerShell),
+sem que você precise digitar o caminho completo até onde o programa foi instalado.
+6-extensões python: 
+Python extension pack: é um pacote compilado (bundle) que instala várias extensões essenciais para programar em Python de uma só vez,
+evitando que você precise buscar e configurar cada ferramenta separadamente.
+Python extended: é um plugin focado exclusivamente em autocompletar inteligente de código (IntelliSense)
+e exibição rápida de documentação para Python.
+7-Ambiente virtual: é uma pasta isolada dentro do seu projeto que guarda uma cópia própria do interpretador Python e das bibliotecas
+(pip) exclusivas daquele projeto.
+8-Ambiente: python -m venv venv = venv/script/activate
+9-comando que desativa o ambiente é o DEACTIVATE
+10- comando requeriment: pip freeze > requirements.txt , e para importar: pip install -r requirements.txt
+11- criando biblioteca para o ambiente: pip install requests
+
+
